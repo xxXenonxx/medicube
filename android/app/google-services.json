@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "665847374462",
+    "firebase_url": "https://mediboook-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "mediboook",
+    "storage_bucket": "mediboook.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665847374462:android:77c42ac6e3d8d35c84ae2f",
+        "android_client_info": {
+          "package_name": "com.example.medibook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6g3SfdtV_NrclFai14YS9vwGd1_UFMnQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
